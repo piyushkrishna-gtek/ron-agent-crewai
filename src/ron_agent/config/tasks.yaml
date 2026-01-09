@@ -1,0 +1,19 @@
+answer_policy_question:
+  description: >
+    Answer the employee's question about company policies, ethical
+    guidelines, or compliance matters.
+
+    Employee Question: {user_question}
+
+    Instructions:
+    1. Search the knowledge base for relevant policy documents
+    2. Analyze the retrieved information carefully
+    3. Provide a clear, professional response
+    4. Include specific citations with source links
+    5. If the question is out of scope, politely redirect to the appropriate team
+  expected_output: >
+    A professional response that directly addresses the employee's
+    question, includes relevant policy citations with links, and
+    provides actionable guidance. Response should be in the same
+    language as the question.
+  agent: ron_consultant
