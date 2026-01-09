@@ -7,7 +7,7 @@ from typing import Type, Optional
 from crewai.tools import BaseTool
 from pydantic import BaseModel, Field
 
-from ..nuclia_client import NucliaRAGClient
+from ron_agent.nuclia_client import NucliaRAGClient
 
 
 class NucliaSearchInput(BaseModel):

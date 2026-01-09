@@ -11,7 +11,7 @@ from crewai.project import CrewBase, agent, crew, task
 
 from dotenv import load_dotenv
 
-from .tools.nuclia_tool import NucliaSearchTool
+from ron_agent.tools.nuclia_tool import NucliaSearchTool
 
 # Load environment variables with override
 env_path = Path(__file__).parent.parent.parent / '.env'

@@ -13,7 +13,7 @@ from dotenv import load_dotenv
 env_path = Path(__file__).parent.parent.parent / '.env'
 load_dotenv(env_path, override=True)
 
-from .crew import RonCrew
+from ron_agent.crew import RonCrew
 
 
 def run(inputs: dict = None):
